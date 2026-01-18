@@ -1,0 +1,57 @@
+{
+  "background_color": "#ffffff",
+  "description": "Spirituele mobiele app met tarot dagkaart, positieve boodschap, ademhalingsoefeningen, sterrenbeelden, stenen en zielspad op basis van geboortedatum.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Tarot-Journey",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Tarot-Journey",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://storage.googleapis.com/gpt-engineer-file-uploads/Y5ESg41ZWTafxVy23UrNa3wdPQg2/uploads/1768745433343-ChatGPT Image 18 jan 2026, 15_10_27.png",
+      "type": "image/png",
+      "sizes": "1024x1024",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 1024,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://storage.googleapis.com/gpt-engineer-file-uploads/Y5ESg41ZWTafxVy23UrNa3wdPQg2/social-images/social-1768745379226-screencapture-id-preview-7ad93959-cf45-4ab9-b5a7-de1dc2a70e76-lovable-app-2026-01-18-15_05_10.png",
+      "type": "image/png",
+      "sizes": "1024x494",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 1024,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://celestial-soul-whispers.lovable.app/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "display_override": [
+    "fullscreen",
+    "standalone",
+    "window-controls-overlay"
+  ]
+}
